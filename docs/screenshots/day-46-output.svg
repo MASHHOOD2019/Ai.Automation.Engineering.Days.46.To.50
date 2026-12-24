@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246">
+<style>.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;fill:#e6edf3}.h{font-family:ui-monospace,monospace;font-size:13px;fill:#7ee787}</style>
+<rect width="920" height="246" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="6" fill="#f85149"/><circle cx="46" cy="24" r="6" fill="#d29922"/><circle cx="68" cy="24" r="6" fill="#3fb950"/>
+<text x="92" y="29" class="h">$ python3 evaluator.py</text>
+<text x="24" y="58" class="t">good: PASS score=1.00 failures=none</text>
+<text x="24" y="80" class="t">bad:  FAIL score=0.71 failures=[&#x27;missing_or_empty:confidence&#x27;, &quot;ungrounded_numbers:[&#x27;999&#x27;]&quot;]</text>
+<text x="24" y="102" class="t">output-evaluator: demo assertions passed</text>
+<text x="24" y="124" class="t"></text>
+<text x="24" y="146" class="t">----------------------------------------------------------------------</text>
+<text x="24" y="168" class="t">Ran 5 tests in 0.001s</text>
+<text x="24" y="190" class="t"></text>
+<text x="24" y="212" class="t">OK</text>
+</svg>
