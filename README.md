@@ -33,3 +33,19 @@ Run it:
 cd day-46-output-evaluator
 python3 evaluator.py && python3 -m unittest -v
 ```
+
+## Day 47: Retrieval Evaluation Harness
+
+[`day-47-retrieval-eval/`](day-47-retrieval-eval/) - measure RAG retrieval on
+its own before tuning prompts: deterministic TF-IDF cosine index, Recall@k,
+Precision@k and MRR against a golden set, with a quality gate that fails CI
+when a chunking or indexing change hurts retrieval. No network, no model
+downloads, same input gives the same numbers.
+
+![Day 47 actual output](docs/screenshots/day-47-output.svg)
+
+```bash
+cd day-47-retrieval-eval
+python3 -m unittest test_retrieval_eval
+python3 retrieval_eval.py corpus.json golden.json
+```

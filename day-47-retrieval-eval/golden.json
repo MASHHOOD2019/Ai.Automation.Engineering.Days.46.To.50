@@ -1,0 +1,6 @@
+[
+  {"query": "how do I get a refund", "relevant": ["refund-policy"]},
+  {"query": "warranty coverage for defects", "relevant": ["warranty"]},
+  {"query": "forgot password reset", "relevant": ["password-reset"]},
+  {"query": "invoice receipt payment", "relevant": ["billing"]}
+]
